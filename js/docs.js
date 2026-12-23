@@ -78,7 +78,7 @@ window.SCHOOL_SITE_DOCS = [
       [
         "",
         [
-          { "type": "paragraph", "text": "SchoolSite Pro is the latest professional desktop GIS school planning application from Davis Demographics. The sections below introduce basic elements of the user interface." }
+          { "type": "paragraph", "text": "SchoolSite Pro is the latest professional desktop GIS school planning application from MGT Impact Solutions. The sections below introduce basic elements of the user interface." }
         ]
       ],
       [
@@ -267,7 +267,7 @@ window.SCHOOL_SITE_DOCS = [
       [
         "Planning guidance",
         [
-          { "type": "paragraph", "text": "Study areas should be small enough to allow flexibility in modifying boundaries. Davis Demographics suggests no more than 50-75 students per study area." },
+          { "type": "paragraph", "text": "Study areas should be small enough to allow flexibility in modifying boundaries. MGT suggests no more than 50-75 students per study area." },
           { "type": "paragraph", "text": "Although the number of study areas per district varies, the general rule of thumb is that more study areas equals more flexibility. Urban districts will require more study areas due to population density. The opposite is the case for rural areas." },
           { "type": "paragraph", "text": "Study area boundaries in established neighborhoods, however, should never change once established. Study areas in undeveloped portions of the district can be split as development occurs and road circulation patterns become evident. Any changes to study areas should be accomplished prior to students moving into the area." }
         ]
@@ -805,7 +805,7 @@ window.SCHOOL_SITE_DOCS = [
       [
         "Overview",
         [
-          { "type": "paragraph", "text": "The following is a brief tour of the basics of Forecasts in SchoolSite Pro. You can install sample data from Davis Demographics in order to follow along." },
+          { "type": "paragraph", "text": "The following is a brief tour of the basics of Forecasts in SchoolSite Pro. You can install sample data from MGT in order to follow along." },
         ]
       ],
       [
@@ -1801,11 +1801,11 @@ window.SCHOOL_SITE_DOCS = [
         ]
       ],
       [
-        "School of Enrollment (Staffing) Forecasts",
+        "Enrollment Forecasts",
         { "type": "paragraph", "text": "Because school of enrollment forecasts are based on the underlying resident forecasts, the decisions you make about including or excluding students for your resident forecasts carry over into the school of enrollment forecasts. For example, excluding special education (SE) from your resident forecasts excludes them from school of enrollment forecasts. There are a few exceptions in that out-of-district and unmatched students are included in the school of enrollment forecasts. To learn more about how school of enrollment forecasts are calculated, see the following help topic." }
       ],
       [
-        "Davis Demographicsâ€™ Student Type Classifications in order of priority",
+        "MGT Student Type Classifications in order of priority",
         [
           { "type": "paragraph", "text": "Student Types used in Redistricting Plans (for students with grades -1 through 12)" },
           { "type": "table", "headers": ["Code", "Student Type", "Plans by Residence", "Plans by Enrollment", "Plans by Forecasted Students"], "rows": [
@@ -2146,8 +2146,7 @@ window.SCHOOL_SITE_DOCS = [
           { "type": "ordered", "items": [
             { "text": "HERE (formerly known as NAVTEQ)", "href": "https://www.here.com/" },
             { "text": "TOMTOM", "href": "https://www.tomtom.com/en_us/" },
-            { "text": "Esri StreetMap Premium", "href": "https://www.esri.com/en-us/arcgis/products/arcgis-streetmap-premium/overview" },
-            { "text": "Davis Demographics & Planning, Inc.", "href": "https://davisdemographics.com/consulting/" }
+            { "text": "Esri StreetMap Premium", "href": "https://www.esri.com/en-us/arcgis/products/arcgis-streetmap-premium/overview" }
           ] },
           { "type": "paragraph", "text": "As previously mentioned, many government agencies are maintaining their data with Esri software, and as such, they may already have street data that has been updated on a consistent basis. Many times, these government agencies are willing to sell the data to school districts for a small fee or often at no cost. It would be well worth the effort for the district to explore all avenues of possibilities in regards to this matter." }
         ]
@@ -2235,7 +2234,7 @@ window.SCHOOL_SITE_DOCS = [
             { "text": "Data Checks Made for Redistricting Plans", "href": "#doc/validate-redistricting", "onClick": "event.preventDefault(); route('doc', 'validate-redistricting');" },
             { "text": "Data Checks Made for Forecasts", "href": "#doc/validate-forecasts", "onClick": "event.preventDefault(); route('doc', 'validate-forecasts');" }
           ] },
-          { "type": "paragraph", "text": "If you need further assistance, the list of warnings and errors in the Data Setup Messages table can be emailed to Davis Demographics’ Tech Support by exporting table results and emailing them to techsupport@davisdemographics.com." }
+          { "type": "paragraph", "text": "If you need further assistance, the list of warnings and errors in the Data Setup Messages table can be emailed to MGT Tech Support by exporting table results and emailing them to ddptechsupport@mgt.us" }
         ]
       ]
     ]
@@ -3393,7 +3392,7 @@ window.SCHOOL_SITE_DOCS = [
             { "text": "TomTom can license their street data in Esri format on a county basis. The data can be licensed for display, geocoding and/or routing.", "href": "https://www.tomtom.com/en_us/", "target": "_blank" },
             { "text": "HERE (formerly NAVTEQ) can license their street data in Esri format on a county basis. The data can be licensed for display, geocoding and/or routing.", "href": "https://www.here.com/", "target": "_blank" }
           ] },
-          { "type": "paragraph", "text": "However, if the District would rather have Davis Demographics create the data, we would be happy to provide you with a quote. For more information, please contact us at: info@davisdemographics.com" }
+          { "type": "paragraph", "text": "However, if the District would rather have MGT create the data, we would be happy to provide you with a quote. For more information, please contact us at: ddptechsupport@mgt.us" }
         ]
       ],
       [
