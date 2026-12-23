@@ -1427,13 +1427,22 @@ The students moved as well as reported in the statistics window are those that w
 
 ### Current Enrollment Plan
 
-During setup for plans based upon Current Enrollment, the software will determine which students are outside the District (OD) or non-geocoded (UM). Those students will not be moved during the boundary planning process. In the statistics window non-resident and unmatched students will be listed by their school of enrollment under a separate OD_UM column. Of the remaining geocoded students residing in the District, those students outside of grades -1 through 12 are automatically excluded from the boundary planning process but are reported with their enrolled school under the Non_PK12 column in the statistics window.
+During setup for plans based upon Current Enrollment, the software will determine which students are outside the District (OD) or non-geocoded (UM). Those students will not be moved during the boundary planning process. In the statistics window non-resident and unmatched students will be listed by their school of enrollment under a separate OD_UM column. Of the remaining geocoded students residing in the District, those students outside of grades -1 through 12 are automatically excluded from the boundary planning process but are reported with their enrolled school under the NonPK12 column in the statistics window.
 
-Once the non-resident, unmatched and non-PK12 students have been identified, you have an option to choose a field in your student data to identify which of the remaining -1 through 12th grade students you may wish to exclude from boundary planning and reporting. The default field is STUTYPE. Using the STUTYPE field, you have the option of excluding any of the remaining classes of students, such as SE, OT, IS, CH, etc. For those that you choose to exclude, they will not be moved during the boundary planning process, however, they will appear as part of the enrollment at their school under a separate column in the statistics window similar to Non_PK12 and OD_UM.
+You also have an option to choose a field in your student data to identify any -1 through 12th grade students you may wish to exclude from boundary planning. This includes students who are out of District or unmatched. They are counted in the column for their exemption instead of OD_UM, so each student is counted only once. The default field is STUTYPE. Using the STUTYPE field, you have the option of excluding any class of students, such as SE, OT, IS, CH, etc. For those that you choose to exclude, they will not be moved during the boundary planning process, however, they will appear as part of the enrollment at their school under a separate column in the statistics window similar to NonPK12 and OD_UM.
+
+Each student is counted only once. If a student matches more than one category, SchoolSite Pro uses the first match in this order:
+
+| Order | Student | Counted in | Moved by boundary changes |
+| --- | --- | --- | --- |
+| 1 | Exempt, in grades -1 through 12, including out of District or unmatched students | The column for their exemption, such as SE | No |
+| 2 | Out of District or unmatched, and not exempt | OD_UM | No |
+| 3 | Any remaining student outside of grades -1 through 12 | NonPK12 | No |
+| 4 | All other students | Their grade level | Yes |
 
 If you choose not to exclude them from boundary planning, they will be treated as a regular student and will be subject to moving during the boundary planning process and will be reported under the appropriate grade level in the statistics window.
 
-If you choose an optional field other than STUTYPE to identify classes of students, you can create any classification codes you wish to identify students to be excluded from the boundary planning process. The out of District, unmatched and non-PK12 tests will still be performed, but you are provided unlimited flexibility as to how to code and select the remaining resident PK/TK through 12th grade students for boundary planning. For example, you could code a group of students in a specific program such as dual language program offered only at specific schools to be excluded from the boundary planning process so they remain at the program school. Or you may choose more specific codes for handling special education classes.
+If you choose an optional field other than STUTYPE to identify classes of students, you can create any classification codes you wish to identify students to be excluded from the boundary planning process. The out of District, unmatched and non-PK12 tests will still be performed, but you are provided unlimited flexibility as to how to code and select PK/TK through 12th grade students for boundary planning. For example, you could code a group of students in a specific program such as dual language program offered only at specific schools to be excluded from the boundary planning process so they remain at the program school. Or you may choose more specific codes for handling special education classes.
 
 ### How Classification Codes are used in SchoolSite Pro Enrollment Forecasting
 
@@ -1860,23 +1869,23 @@ For more information about the data requirements for creating Redistricting Plan
 
 If you need further assistance, the list of warnings and errors in the Data Setup Messages table can be emailed to Davis Demographics’ Tech Support by exporting table results and emailing them to techsupport@davisdemographics.com.
 
-## Data Checks Made for Redistricting Plans - SEE NOTES
+## Data Checks Made for Redistricting Plans
 
-Article link: [Open Data Checks Made for Redistricting Plans - SEE NOTES](https://www.schoolsite.pro/#doc/validate-redistricting)
+Article link: [Open Data Checks Made for Redistricting Plans](https://www.schoolsite.pro/#doc/validate-redistricting)
 
 Below is a list of the data checks that SchoolSite Pro makes when using Data Setup specifically for redistricting plans.
 
-### Data Checks Made for Redistricting Plans - SEE NOTES | SchoolSite Pro for ArcGIS Pro 3.3+
+### Data Checks Made for Redistricting Plans | SchoolSite Pro for ArcGIS Pro 3.3+
 
 Below is a list of the data checks that SchoolSite Pro makes when using DataSetup specifically for redistricting plans.
 
-## Data Checks Made for Forecasts - SEE NOTES
+## Data Checks Made for Forecasts
 
-Article link: [Open Data Checks Made for Forecasts - SEE NOTES](https://www.schoolsite.pro/#doc/validate-forecasts)
+Article link: [Open Data Checks Made for Forecasts](https://www.schoolsite.pro/#doc/validate-forecasts)
 
 Below is a list of the data checks that SchoolSite Pro makes when using Data Setup specifically for use in forecasts.
 
-### Data Checks Made for Forecasts - SEE NOTES | SchoolSite Pro for ArcGIS Pro 3.3+
+### Data Checks Made for Forecasts | SchoolSite Pro for ArcGIS Pro 3.3+
 
 Below is a list of the data checks that SchoolSite Pro makes when using Data Setup specifically for use in forecasts.
 
